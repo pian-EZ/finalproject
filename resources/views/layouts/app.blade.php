@@ -85,7 +85,7 @@
                     <a href="{{ route('prayer-times') }}" class="px-4 py-2 rounded hover:bg-opacity-80 {{ request()->routeIs('prayer-times') ? 'nav-link-active' : '' }}">
                         <i class="fas fa-clock mr-2"></i>Jadwal Solat
                     </a>
-                    <a href="{{ route('qiblah') }}" class="px-4 py-2 rounded hover:bg-opacity-80 {{ request()->routeIs('qiblah') ? 'nav-link-active' : '' }}">
+                    <a href="https://qiblafinder.withgoogle.com/intl/en/desktop" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded hover:bg-opacity-80">
                         <i class="fas fa-compass mr-2"></i>Kompas Kiblat
                     </a>
                     <a href="{{ route('halal-food') }}" class="px-4 py-2 rounded hover:bg-opacity-80 {{ request()->routeIs('halal-food') ? 'nav-link-active' : '' }}">
@@ -107,7 +107,7 @@
                 <a href="{{ route('prayer-times') }}" class="block px-4 py-2 rounded hover:bg-opacity-80">
                     <i class="fas fa-clock mr-2"></i>Jadwal Solat
                 </a>
-                <a href="{{ route('qiblah') }}" class="block px-4 py-2 rounded hover:bg-opacity-80">
+                <a href="https://qiblafinder.withgoogle.com/intl/en/desktop" target="_blank" rel="noopener noreferrer" class="block px-4 py-2 rounded hover:bg-opacity-80">
                     <i class="fas fa-compass mr-2"></i>Kompas Kiblat
                 </a>
                 <a href="{{ route('halal-food') }}" class="block px-4 py-2 rounded hover:bg-opacity-80">
